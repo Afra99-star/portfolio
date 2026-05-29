@@ -1,0 +1,232 @@
+/* ============================================================
+   AFRASAIYAB — SEO PORTFOLIO DESIGN SYSTEM
+   colors_and_type.css
+   Dark-first. Geometric/techy. Blue primary, emerald data accent.
+   Premium-SaaS-dashboard aesthetic.
+   ============================================================ */
+
+/* ---- Fonts ----
+   Display : Space Grotesk  (geometric, techy headlines + numerals)
+   UI/Body : Geist          (neutral, precise, premium SaaS)
+   Mono    : Geist Mono     (data, metric labels, kbd, code)
+   Loaded from Google Fonts. Local copies live in /fonts as fallback note. */
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Geist:wght@300;400;500;600;700&family=Geist+Mono:wght@400;500;600&display=swap');
+
+:root {
+  /* ============================================================
+     COLOR — RAW PALETTE
+     ============================================================ */
+
+  /* Neutral / deep-gray ink scale (dark-first foundation) */
+  --ink-950: #06080C;   /* page void — deepest */
+  --ink-900: #0A0E14;   /* app background */
+  --ink-850: #0E131B;   /* base surface */
+  --ink-800: #141A24;   /* card surface */
+  --ink-750: #1A212D;   /* elevated surface */
+  --ink-700: #232C3A;   /* hairline-on-dark / inset */
+  --ink-600: #2E3949;   /* strong border */
+  --ink-500: #3C4859;   /* disabled stroke */
+  --ink-400: #5A6678;   /* muted text */
+  --ink-300: #7B8799;   /* secondary text low */
+  --ink-200: #A6B1C2;   /* secondary text */
+  --ink-100: #D3DAE5;   /* near-white text */
+  --ink-050: #EEF2F8;   /* primary text */
+  --ink-000: #FBFCFE;   /* pure highlight */
+
+  /* Primary — electric blue (brand, CTAs, links, focus) */
+  --blue-700: #1D4FD8;
+  --blue-600: #2563EB;
+  --blue-500: #3B7BFF;  /* PRIMARY */
+  --blue-400: #5E97FF;
+  --blue-300: #8FB6FF;
+  --blue-glow: rgba(59, 123, 255, 0.45);
+  --blue-soft: rgba(59, 123, 255, 0.12);
+
+  /* Secondary — emerald (data growth, positive deltas, success) */
+  --emerald-600: #059669;
+  --emerald-500: #10B981;  /* DATA POSITIVE */
+  --emerald-400: #34D399;
+  --emerald-300: #6EE7B7;
+  --emerald-glow: rgba(16, 185, 129, 0.40);
+  --emerald-soft: rgba(16, 185, 129, 0.12);
+
+  /* Data semantics */
+  --down-500: #FB5779;     /* negative delta / decline */
+  --down-soft: rgba(251, 87, 121, 0.12);
+  --warn-500: #F5A524;     /* caution / pending */
+  --warn-soft: rgba(245, 165, 36, 0.12);
+
+  /* ============================================================
+     COLOR — SEMANTIC TOKENS
+     ============================================================ */
+  --bg-page:        var(--ink-900);
+  --bg-void:        var(--ink-950);
+  --bg-surface:     var(--ink-850);
+  --bg-card:        var(--ink-800);
+  --bg-elevated:    var(--ink-750);
+  --bg-inset:       var(--ink-950);
+
+  --fg-primary:     var(--ink-050);
+  --fg-secondary:   var(--ink-200);
+  --fg-muted:       var(--ink-400);
+  --fg-onAccent:    #FFFFFF;
+
+  --border-subtle:  rgba(255, 255, 255, 0.06);
+  --border-default: rgba(255, 255, 255, 0.10);
+  --border-strong:  rgba(255, 255, 255, 0.16);
+  --border-accent:  rgba(59, 123, 255, 0.55);
+
+  --accent:         var(--blue-500);
+  --accent-hover:   var(--blue-400);
+  --accent-press:   var(--blue-600);
+  --data-up:        var(--emerald-500);
+  --data-down:      var(--down-500);
+
+  --focus-ring:     var(--blue-500);
+
+  /* ============================================================
+     TYPOGRAPHY — FAMILIES
+     ============================================================ */
+  --font-display: 'Space Grotesk', 'Space Grotesk Fallback', system-ui, sans-serif;
+  --font-sans:    'Geist', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono:    'Geist Mono', ui-monospace, 'SF Mono', 'Cascadia Code', monospace;
+
+  /* TYPE SCALE — fluid-ish step values (px) */
+  --fs-display:  clamp(48px, 6vw, 84px);  /* hero numerals / big stat */
+  --fs-h1:       clamp(36px, 4.4vw, 56px);
+  --fs-h2:       clamp(28px, 3vw, 38px);
+  --fs-h3:       24px;
+  --fs-h4:       20px;
+  --fs-body-lg:  18px;
+  --fs-body:     16px;
+  --fs-body-sm:  14px;
+  --fs-caption:  13px;
+  --fs-overline: 12px;   /* mono eyebrow labels */
+
+  /* WEIGHTS */
+  --fw-light: 300;
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+
+  /* LINE HEIGHTS */
+  --lh-tight: 1.05;
+  --lh-snug: 1.2;
+  --lh-normal: 1.5;
+  --lh-relaxed: 1.65;
+
+  /* LETTER SPACING */
+  --ls-tight: -0.03em;   /* large display */
+  --ls-snug: -0.015em;   /* headings */
+  --ls-normal: 0em;
+  --ls-wide: 0.04em;
+  --ls-overline: 0.18em; /* mono eyebrows / labels */
+
+  /* ============================================================
+     SPACING  (4px base grid)
+     ============================================================ */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 20px;
+  --sp-6: 24px;
+  --sp-8: 32px;
+  --sp-10: 40px;
+  --sp-12: 48px;
+  --sp-16: 64px;
+  --sp-20: 80px;
+  --sp-24: 96px;
+  --sp-32: 128px;
+
+  /* ============================================================
+     RADII
+     ============================================================ */
+  --r-xs: 6px;
+  --r-sm: 10px;
+  --r-md: 14px;   /* default card */
+  --r-lg: 20px;
+  --r-xl: 28px;
+  --r-pill: 999px;
+
+  /* ============================================================
+     ELEVATION / SHADOW
+     On dark, shadows are deep + tight; "glow" carries emphasis.
+     ============================================================ */
+  --shadow-sm:  0 1px 2px rgba(0,0,0,0.4);
+  --shadow-md:  0 8px 24px -8px rgba(0,0,0,0.55);
+  --shadow-lg:  0 24px 60px -16px rgba(0,0,0,0.65);
+  --shadow-card: 0 1px 0 rgba(255,255,255,0.04) inset, 0 12px 32px -12px rgba(0,0,0,0.6);
+  --glow-blue:    0 0 0 1px rgba(59,123,255,0.4), 0 8px 32px -6px var(--blue-glow);
+  --glow-emerald: 0 0 0 1px rgba(16,185,129,0.4), 0 8px 32px -6px var(--emerald-glow);
+
+  /* ============================================================
+     MOTION
+     ============================================================ */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);     /* primary — confident settle */
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 120ms;
+  --dur-base: 200ms;
+  --dur-slow: 360ms;
+
+  /* layout */
+  --container: 1200px;
+  --container-narrow: 880px;
+}
+
+/* ============================================================
+   SEMANTIC TYPOGRAPHY CLASSES
+   ============================================================ */
+.t-overline {
+  font-family: var(--font-mono);
+  font-size: var(--fs-overline);
+  font-weight: var(--fw-medium);
+  letter-spacing: var(--ls-overline);
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.t-display {
+  font-family: var(--font-display);
+  font-size: var(--fs-display);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-tight);
+  color: var(--fg-primary);
+}
+.t-h1 { font-family: var(--font-display); font-size: var(--fs-h1); font-weight: var(--fw-bold); line-height: var(--lh-tight); letter-spacing: var(--ls-snug); color: var(--fg-primary); }
+.t-h2 { font-family: var(--font-display); font-size: var(--fs-h2); font-weight: var(--fw-semibold); line-height: var(--lh-snug); letter-spacing: var(--ls-snug); color: var(--fg-primary); }
+.t-h3 { font-family: var(--font-display); font-size: var(--fs-h3); font-weight: var(--fw-semibold); line-height: var(--lh-snug); letter-spacing: var(--ls-snug); color: var(--fg-primary); }
+.t-h4 { font-family: var(--font-sans); font-size: var(--fs-h4); font-weight: var(--fw-semibold); line-height: var(--lh-snug); color: var(--fg-primary); }
+.t-body-lg { font-family: var(--font-sans); font-size: var(--fs-body-lg); font-weight: var(--fw-regular); line-height: var(--lh-relaxed); color: var(--fg-secondary); }
+.t-body { font-family: var(--font-sans); font-size: var(--fs-body); font-weight: var(--fw-regular); line-height: var(--lh-normal); color: var(--fg-secondary); }
+.t-body-sm { font-family: var(--font-sans); font-size: var(--fs-body-sm); font-weight: var(--fw-regular); line-height: var(--lh-normal); color: var(--fg-secondary); }
+.t-caption { font-family: var(--font-sans); font-size: var(--fs-caption); font-weight: var(--fw-regular); line-height: var(--lh-normal); color: var(--fg-muted); }
+.t-metric {
+  font-family: var(--font-display);
+  font-weight: var(--fw-bold);
+  line-height: 1;
+  letter-spacing: var(--ls-tight);
+  font-feature-settings: 'tnum' 1, 'zero' 1;  /* tabular + slashed zero */
+  color: var(--fg-primary);
+}
+.t-mono-label {
+  font-family: var(--font-mono);
+  font-size: var(--fs-caption);
+  font-weight: var(--fw-medium);
+  letter-spacing: 0.02em;
+  color: var(--fg-muted);
+}
+
+/* Data delta helpers */
+.is-up { color: var(--data-up); }
+.is-down { color: var(--data-down); }
+
+/* Utility base reset hooks (optional) */
+.ds-base {
+  background: var(--bg-page);
+  color: var(--fg-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
